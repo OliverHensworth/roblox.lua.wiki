@@ -2,7 +2,7 @@
 ## Properties
 
 `id` - integer
-<GROUP>.id returns the group Id.
+[GROUP].id returns the group Id.
 ```lua
 local roblox = require("roblox.lua")
 roblox.group(123456, function(groupInfo)
@@ -12,7 +12,7 @@ end)
 ```
 
 `name` - string
-<GROUP>.name returns the group's name.
+[GROUP].name returns the group's name.
 ```lua
 local roblox = require("roblox.lua")
 roblox.group(123456, function(groupInfo)
@@ -22,7 +22,7 @@ end)
 ```
 
 `description` - string
-<GROUP>.description returns the group's description.
+[GROUP].description returns the group's description.
 ```lua
 local roblox = require("roblox.lua")
 roblox.group(123456, function(groupInfo)
@@ -32,7 +32,7 @@ end)
 ```
 
 `description` - string
-<GROUP>.description returns the group's description.
+[GROUP].description returns the group's description.
 ```lua
 local roblox = require("roblox.lua")
 roblox.group(123456, function(groupInfo)
@@ -42,7 +42,7 @@ end)
 ```
 
 `owner` - table
-<GROUP>.owner returns the group's owner.
+[GROUP].owner returns the group's owner.
 ```lua
 local roblox = require("roblox.lua")
 roblox.group(123456, function(groupInfo)
@@ -55,7 +55,7 @@ end)
 ```
 
 `shout` - table
-<GROUP>.shout returns the group's shout.
+[GROUP].shout returns the group's shout.
 ```lua
 local roblox = require("roblox.lua")
 roblox.group(123456, function(groupInfo)
@@ -71,7 +71,7 @@ end)
 ```
 
 `created` - table
-<GROUP>.created returns when the group is created.
+[GROUP].created returns when the group is created.
 ```lua
 local roblox = require("roblox.lua")
 roblox.group(123456, function(groupInfo)
